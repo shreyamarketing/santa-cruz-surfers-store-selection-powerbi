@@ -19,7 +19,9 @@ Competition-provided dataset: 4,980 orders across three stores (The Tidal Wave, 
 - **T-Shirts** are the top category by orders (902), and they sit below the $39.99 bat price point. This supports bundling the bat with a tee.
 
 ## Recommendation
-[Add your team's final recommendation: store, target customers, and bundle.]
+- **Store:** Launch at **Shaka Vibes Co.**, which had the highest loyalty-member order share (54.0%), the most collectibles orders (423), and the highest game-day revenue per day.
+- **Target:** Loyalty members first, since they order about twice as often as non-members (2.74 vs. 1.27 orders per customer). The 25-34 age group is the largest audience segment.
+- **Bundle:** The **Game Day Slugger Pack** at **$64.99**, which is the signed mini bat ($39.99) plus a Surfers tee ($30.99) for less than the $70.98 separate price. It would be offered on home game days, with early access for loyalty members.
 
 ## Dashboard Pages
 ### 1. Store Selection
